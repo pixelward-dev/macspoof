@@ -1,6 +1,6 @@
 # MacSpoof
 
-Wi-Fi MAC address changer for RootHide (arm64e).
+Wi-Fi MAC address changer for RootHide (arm64e) and rootless (arm64) jailbreaks.
 
 ## Features
 
@@ -11,7 +11,9 @@ Wi-Fi MAC address changer for RootHide (arm64e).
 
 ## Install
 
-1. Download `MacSpoof-v0.7.1-roothide-arm64e.deb` from Releases.
+1. Download the build for your jailbreak from [Releases](https://github.com/pixelward-dev/macspoof/releases/tag/v0.7.1):
+   - **RootHide (arm64e):** `MacSpoof-v0.7.1-roothide-arm64e.deb`
+   - **Rootless (arm64):** `MacSpoof-v0.7.1-rootless-arm64.deb`
 2. Install it with Sileo or Zebra.
 3. Respring.
 4. Open Settings → MacSpoof and enable the tweak.
@@ -33,8 +35,9 @@ If you use Choicy, allow MacSpoof in Settings.
 - Fixed MAC not applying (network config format)
 - Fixed Settings crash with old config
 - LOG (copy) diagnostics
+- Rootless (arm64) build added alongside the RootHide (arm64e) build
 
 ## Requirements
 
-- RootHide, arm64e
-- Tested on iOS 17.0
+- RootHide (arm64e) or rootless (arm64) jailbreak
+- RootHide build tested on iOS 17.0; the rootless build is untested
